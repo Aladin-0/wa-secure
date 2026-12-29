@@ -1,0 +1,12 @@
+/bin/
+/dist/
+/wa-secure
+*.db
+*.db-*
+*.log
+*.jsonl
+*.sock
+*.lock
+outbox/
+media/
+wa-secure-data/

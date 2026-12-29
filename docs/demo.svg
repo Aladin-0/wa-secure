@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" width="860" height="372" role="img" aria-label="Example: you ask your AI to tell Maya you are ten minutes late. It finds the chat, sends the message through wa-secure, and shows her reply.">
+<rect width="860" height="372" rx="14" fill="#10201b"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">
+<text x="32" y="44" fill="#7fa396">Your AI app</text>
+<text x="32" y="86" fill="#25d366">&gt;</text><text x="52" y="86" fill="#f1f7f4">Tell Maya I'm 10 minutes late</text>
+<text x="32" y="126" fill="#7fa396">wa-secure · list_chats "maya"</text>
+<text x="32" y="150" fill="#7fa396">wa-secure · send_message</text>
+<text x="32" y="188" fill="#f1f7f4">Sent to Maya.</text>
+<text x="32" y="236" fill="#25d366">&gt;</text><text x="52" y="236" fill="#f1f7f4">Did she reply?</text>
+<text x="32" y="276" fill="#7fa396">wa-secure · list_messages</text>
+<text x="32" y="314" fill="#f1f7f4">Yes: "No rush, I'll get us a table."</text>
+</g>
+<rect x="500" y="24" width="328" height="324" rx="12" fill="#efe7dc"/>
+<path d="M500 36a12 12 0 0 1 12-12h304a12 12 0 0 1 12 12v40H500z" fill="#0b6b57"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15">
+<circle cx="530" cy="50" r="14" fill="#a8d5c6"/><text x="530" y="55" text-anchor="middle" fill="#0b4a3d" font-weight="600">M</text>
+<text x="556" y="55" fill="#fff" font-weight="600">Maya</text>
+<rect x="596" y="112" width="216" height="58" rx="10" fill="#d9fdd3"/>
+<text x="612" y="137" fill="#14231e">I'm 10 minutes late</text><text x="798" y="159" text-anchor="end" font-size="12" fill="#5d7a70">18:52</text>
+<rect x="516" y="190" width="252" height="58" rx="10" fill="#fff"/>
+<text x="532" y="215" fill="#14231e">No rush, I'll get us a table.</text><text x="754" y="237" text-anchor="end" font-size="12" fill="#6b7a75">18:53</text>
+</g>
+</svg>
