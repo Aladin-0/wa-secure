@@ -13,7 +13,6 @@ jobs:
         include:
           - { os: ubuntu-latest, name: linux-amd64, static: true }
           - { os: ubuntu-24.04-arm, name: linux-arm64, static: true }
-          - { os: macos-latest, name: macos-arm64, static: false }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

@@ -28,10 +28,10 @@ One program. No network port. All your AI sessions share one connection.
 
 ### 1. Install
 
-Download it for your computer from the [latest release](https://github.com/Aladin-0/wa-secure/releases/latest), or use the terminal:
+Download it for Linux from the [latest release](https://github.com/Aladin-0/wa-secure/releases/latest), or use the terminal:
 
 ```sh
-# Pick one: linux-amd64, linux-arm64, macos-arm64
+# Most PCs: linux-amd64. ARM computers: linux-arm64
 NAME=linux-amd64
 
 mkdir -p ~/.local/bin
@@ -39,7 +39,7 @@ curl -fsSL "https://github.com/Aladin-0/wa-secure/releases/latest/download/wa-se
 ```
 
 <details>
-<summary>Build it yourself, or check the download</summary>
+<summary>On macOS, build it yourself. Or check the download</summary>
 
 With [Go](https://go.dev/dl/) and a C compiler installed:
 
@@ -155,7 +155,7 @@ Put files you want to send in the `outbox` folder inside the data folder.
 
 wa-secure is an independent, unofficial project, not connected with WhatsApp or Meta. It links the way WhatsApp Web does, using [whatsmeow](https://github.com/tulir/whatsmeow). It is made for personal use: WhatsApp can ban numbers that use unofficial apps or send in bulk.
 
-It runs on Linux and macOS.
+It is built and tested on Linux. macOS should work when you build it yourself, but it has not been tested yet.
 
 ## Contributing
 
